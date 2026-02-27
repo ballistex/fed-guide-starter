@@ -1,0 +1,10 @@
+{
+  "name": "federal-ai-service",
+  "version": "1.0.0",
+  "description": "A realistic starter for Guide demo with vulnerable utilities.",
+  "main": "index.js",
+  "dependencies": {
+    "lodash": "4.17.10",
+    "axios": "0.18.0"
+  }
+}
